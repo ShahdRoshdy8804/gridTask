@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #321E1E;
+}
+.title{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: white;
+    text-shadow:    1px   1px  7px  rgb(236, 223, 204) ;
+}
+.parent{
+    display: grid;
+    gap: 10px;
+   grid-template-columns: repeat(6, 1fr);
+    grid-auto-rows: minmax(200px , auto);  
+
+}
+
+.img{
+    padding: 35px;
+    border-radius: 10px;
+}
+.img1{
+    background-image: url(../images/img1.jpg);
+    background-size: cover;
+    grid-row: 1/3;
+   
+}
+.img2{
+    background-image: url(../images/img2.jpg);
+    background-size: cover;
+    grid-row:1/2;
+}
+.img3{
+    background-image: url(../images/img3.jpg);
+    background-size: cover;
+    grid-column: 2/4;
+    grid-row: 2/5;
+}
+.img4{
+    background-image: url(../images/img4.jpg);
+    background-size: cover;
+    grid-column: 3/5;
+}
+.img5{
+    background-image: url(../images/img5.jpg);
+    background-size: cover;
+    grid-row: 1/3;
+    grid-column: 5/7;
+}
+.img6{
+    background-image: url(../images/img7.jpg);
+    background-size: cover;
+    grid-row:2/4;
+   grid-column: 4/5;
+}
+.img7{
+    background-image: url(../images/img11.jpg);
+    background-size: cover;
+    grid-row:3/5;
+}
+.img8{
+    background-image: url(../images/img6.jpg);
+    background-size: cover;
+    grid-row:4/5;
+   grid-column: 4/5;
+}
+.img9{
+    background-image: url(../images/img10.jpg);
+    background-size: cover;
+    grid-row:3/4;
+   grid-column: 5/7;
+}
+.img10{
+    background-image: url(../images/img13.jpg);
+    background-size: cover;
+    grid-row:4/6;
+   grid-column: 4/7;
+}
+.img11{
+    background-image: url(../images/img12.jpg);
+    background-size: cover;
+    grid-row:5/6;
+   grid-column: 1/3;
+}
+.img12{
+    background-image: url(../images/img14.jpg);
+    background-size: cover;
+    grid-row:5/6;
+   grid-column: 3/4;
+}
+.img13{
+    background-image: url(../images/img16.jpg);
+    background-size: cover;
+    grid-row:6/7;
+    grid-column: 1/4;
+}
+.img14{
+    background-image: url(../images/img9.jpg);
+    background-size: cover;
+    grid-row:6/7;
+    grid-column: 4/5;
+}
+.img15{
+    background-image: url(../images/img17.jpg);
+    background-size: cover;
+    grid-row:6/7;
+    grid-column: 5/7;
+}
